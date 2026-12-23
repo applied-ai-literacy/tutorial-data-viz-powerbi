@@ -1,0 +1,19 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: Data Visualization with Power BI
+description: Create charts and a dashboard that communicate research findings without misleading people. You
+  learn to label clearly, design for accessibility and show uncertainty in the data.
+topics:
+  - data-workflows
+tools:
+  - Power BI
+  - Excel
+difficulty: Intermediate
+duration: About 90 minutes
+needs: A Microsoft account with access to Power BI and Excel Copilot, and a small dataset.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
