@@ -19,11 +19,12 @@ The focus is not just on how to make charts—but how to use visualization as a 
 - Reflect on design decisions and responsible practice in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
-- **Power BI Desktop (Education or Free Tier)** – to design, format, and publish data dashboards.  
+- **Power BI Desktop** – to design, format, and publish data dashboards.  
 - **Excel Copilot** – to clean, summarize, and prepare data before visualization.  
 
 ## Prerequisites
-- A Microsoft account with access to **Power BI** and **Excel Copilot**.  
+- A work or school Microsoft account with access to **Power BI**. Personal accounts are not accepted.  
+- **If you don’t see Copilot in Excel:** it depends on your Microsoft 365 license. You can paste your text or table into [Copilot Chat](https://copilot.cloud.microsoft) and use the same prompts.  
 - A small, structured dataset (for example, survey responses or publication metrics).  
 - Basic familiarity with tables, charts, and academic data interpretation.  
 
