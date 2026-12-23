@@ -14,7 +14,7 @@ The focus is not just on how to make charts—but how to use visualization as a 
 - Create dashboards and visualizations that prioritize accessibility and context.  
 - Represent uncertainty and data limitations transparently.  
 - Apply ethical visualization principles to academic or community data.  
-- Reflect on design decisions and responsible practice in `/deliverables/REFLECTION.md`.
+- Reflect on design decisions and responsible practice in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
 - **Power BI Desktop (Education or Free Tier)** – to design, format, and publish data dashboards.  
@@ -89,10 +89,10 @@ The focus is not just on how to make charts—but how to use visualization as a 
 - **Accessibility checker errors?** Add text alternatives and ensure labels are not embedded in images.  
 
 ## Deliverable Checklist
-- [x] Imported and verified dataset.  
-- [x] Created accessible and contextualized visualizations.  
-- [x] Represented uncertainty clearly.  
-- [x] Reflected on ethical design in `/deliverables/REFLECTION.md`.  
+- [ ] Imported and verified dataset.  
+- [ ] Created accessible and contextualized visualizations.  
+- [ ] Represented uncertainty clearly.  
+- [ ] Reflected on ethical design in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
