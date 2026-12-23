@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Visualizing data is one of the most powerful ways to communicate research findings, but visuals can also mislead if not designed ethically.  
 This tutorial introduces **Power BI**, Microsoft’s data visualization and analytics platform, as a tool for creating accessible and transparent research dashboards. You’ll learn how to design charts and visuals that clearly represent uncertainty, ensure accessibility, and communicate complex findings responsibly.  
 The focus is not just on how to make charts—but how to use visualization as a tool for clarity, inclusivity, and ethical storytelling.
@@ -94,5 +96,4 @@ The focus is not just on how to make charts—but how to use visualization as a 
 - [ ] Represented uncertainty clearly.  
 - [ ] Reflected on ethical design in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
